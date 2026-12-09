@@ -1,6 +1,7 @@
 // Friday 5 PM Hotfix: one commit subject, no filler.
 // It names what broke (the login loop), that it is patched, and lets
 // the hour carry the wit: the weekend is restored, nothing more said.
+// Restraint is the point; a tired engineer reads this in one glance.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
