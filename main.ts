@@ -13,7 +13,13 @@ if (length < 1 || length > 100) {
 if (line.includes("\n")) {
   throw new Error("entry must be exactly one line");
 }
-for (const required of ["fix(auth):", "login loop", "patched", "Friday 5pm"]) {
+for (const required of [
+  "fix(auth):",
+  "login loop",
+  "patched",
+  "Friday 5pm",
+  "weekend restored",
+]) {
   if (!line.includes(required)) {
     throw new Error(`commit line must state ${required}`);
   }
